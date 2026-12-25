@@ -1,0 +1,17 @@
+{
+  "train": {
+    "count": 27136,
+    "max_atoms": 20,
+    "parse_failures": 0
+  },
+  "val": {
+    "count": 9047,
+    "max_atoms": 20,
+    "parse_failures": 0
+  },
+  "test": {
+    "count": 9046,
+    "max_atoms": 20,
+    "parse_failures": 0
+  }
+}

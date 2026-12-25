@@ -1,0 +1,39 @@
+# generated using pymatgen
+data_Sm(Fe5Mo)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.63640213
+_cell_length_b   6.63052353
+_cell_length_c   6.59421193
+_cell_angle_alpha   97.53815313
+_cell_angle_beta   111.57252088
+_cell_angle_gamma   69.73486399
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sm(Fe5Mo)2
+_chemical_formula_sum   'Sm1 Fe10 Mo2'
+_cell_volume   176.84698636
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sm  Sm0  1  0.01504597  0.01093301  0.99440598  1
+  Mo  Mo1  1  0.99854249  0.35097384  0.34836400  1
+  Mo  Mo2  1  0.97826558  0.62124687  0.63441181  1
+  Fe  Fe3  1  0.00778824  0.99484229  0.48241243  1
+  Fe  Fe4  1  0.99414277  0.50055259  0.01079896  1
+  Fe  Fe5  1  0.27856901  0.24310508  0.76875508  1
+  Fe  Fe6  1  0.36927658  0.64218557  0.34811473  1
+  Fe  Fe7  1  0.48987243  0.98430920  0.53678393  1
+  Fe  Fe8  1  0.48081023  0.18203127  0.24275190  1
+  Fe  Fe9  1  0.51147676  0.51051009  0.01113039  1
+  Fe  Fe10  1  0.49341172  0.78030920  0.74881715  1
+  Fe  Fe11  1  0.64562249  0.34607863  0.64749384  1
+  Fe  Fe12  1  0.74292547  0.77504694  0.21107545  1

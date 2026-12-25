@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Eu2CrSbO6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.73865557
+_cell_length_b   5.61051791
+_cell_length_c   5.58671490
+_cell_angle_alpha   61.59814217
+_cell_angle_beta   61.60104938
+_cell_angle_gamma   62.26735667
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Eu2CrSbO6
+_chemical_formula_sum   'Eu2 Cr1 Sb1 O6'
+_cell_volume   132.36973049
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cr  Cr0  1  0.00055096  0.98729682  0.99354458  1
+  Sb  Sb1  1  0.49507672  0.42916518  0.43742266  1
+  Eu  Eu2  1  0.41076386  0.33166945  0.41881830  1
+  Eu  Eu3  1  0.85742331  0.84964377  0.71908075  1
+  O  O4  1  0.39498150  0.19757041  0.74580085  1
+  O  O5  1  0.18179041  0.77887076  0.21854359  1
+  O  O6  1  0.26357329  0.68980068  0.80316067  1
+  O  O7  1  0.46637464  0.88142848  0.36101729  1
+  O  O8  1  0.67284334  0.57757109  0.78493059  1
+  O  O9  1  0.73287946  0.66803306  0.25797755  1

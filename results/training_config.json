@@ -1,0 +1,17 @@
+{
+  "cache": "data_cache",
+  "out": "runs/main",
+  "epochs": 80,
+  "batch": 256,
+  "hidden": 96,
+  "steps": 64,
+  "device": "cpu",
+  "threads": 4,
+  "seed": 42,
+  "lr": 0.001,
+  "train_limit": 0,
+  "val_limit": 2048,
+  "train_count": 27136,
+  "val_count": 2048,
+  "parameters": 97945
+}

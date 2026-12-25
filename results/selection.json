@@ -1,0 +1,21 @@
+{
+  "chosen_start": 1,
+  "selection_rule": "Highest validation match rate and lower matched RMSE as tiebreaker",
+  "validation": {
+    "split": "val",
+    "method": "diffusion_t1",
+    "start": 1,
+    "n": 512,
+    "matched": 353,
+    "match_rate": 0.689453125,
+    "rmse_matched": 0.08811720252545088,
+    "valid_rate": 1.0,
+    "error_count": 0,
+    "fallback_count": 0,
+    "seconds": 2.6,
+    "seen_n": 73,
+    "seen_match_rate": 0.3287671232876712,
+    "unseen_n": 439,
+    "unseen_match_rate": 0.7494305239179955
+  }
+}

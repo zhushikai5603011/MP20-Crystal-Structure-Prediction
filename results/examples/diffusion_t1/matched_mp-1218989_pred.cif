@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_SmThCN
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.49775124
+_cell_length_b   6.48674197
+_cell_length_c   6.42746332
+_cell_angle_alpha   33.96732405
+_cell_angle_beta   33.79138845
+_cell_angle_gamma   33.88567799
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SmThCN
+_chemical_formula_sum   'Sm1 Th1 C1 N1'
+_cell_volume   75.03293649
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  C  C0  1  0.99735081  0.02436647  0.99917555  1
+  N  N1  1  0.53354943  0.53532678  0.53153074  1
+  Sm  Sm2  1  0.79260278  0.76990491  0.76240802  1
+  Th  Th3  1  0.25659314  0.24536523  0.25946510  1
